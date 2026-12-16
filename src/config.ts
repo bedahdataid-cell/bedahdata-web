@@ -279,7 +279,7 @@ export const PAKET = [
       'HRD: absensi dan penggajian',
       'Produksi',
       'Komisi karyawan, pengelolaan pelanggan, dan calon pelanggan',
-      'Penasihat AI yang membaca data usaha Anda',
+      'Asisten AI untuk tanya-jawab data usaha Anda',
     ],
     fiturEn: [
       'Everything in Standard',
